@@ -1,7 +1,7 @@
 AntySpamPlugin is AntySpam Microsoft Outlook Plugin migrated from https://archive.codeplex.com/?p=antyspamplugin
 
 Project Description
-Anty spam plugin for Microsoft Outlook 2016, based on http://www.codeproject.com/KB/cs/DNSBL_Lookup.aspx article
+Anty Spam Plugin for Microsoft Outlook 2016, based on http://www.codeproject.com/KB/cs/DNSBL_Lookup.aspx article
 
 lines version 3.x.x for MS Outlook 2016
 
